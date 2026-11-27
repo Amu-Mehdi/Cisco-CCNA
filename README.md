@@ -21,6 +21,7 @@
 - [x] **L05 --- Physical Layer, Cables, and Interface Status:** Straight-through and crossover cables, fiber, speed and duplex, four interface states, reading show command output
 - [x] **L06 --- IPv4 Addressing:** Binary conversion, network/host portions, subnet masks and prefixes, private/public/APIPA/loopback addresses, unicast/broadcast/multicast, default gateway, interface addressing, connected routes, two-network routing lab, and systematic troubleshooting
 - [x] **L07 --- Subnetting (1):** Splitting a block into equal subnets, prefix-to-mask conversion, magic number, network/broadcast/first-host/last-host calculation, host capacity and subnet count formulas, off-by-one errors, two-subnet routing lab in Packet Tracer
+- [x] **L08 --- Subnetting (2): VLSM and Summarization:** Variable-length subnet masks, point-to-point /30 links, address plan documentation, route summarization, overlap errors, and three-router lab implementation in Packet Tracer
 
 ---
 
@@ -28,6 +29,8 @@
 
 ```text
 .
+├── .gitignore
+├── README.md
 ├── labs/                           # Cisco Packet Tracer lab files (.pkt)
 │   ├── L00-intro-v1.pkt
 │   ├── L01-star-v1.pkt
@@ -36,7 +39,8 @@
 │   ├── L04-save-v1.pkt
 │   ├── L05-physical-v1.pkt
 │   ├── L06-ipv4-v1.pkt
-│   └── L07-subnet-v1.pkt
+│   ├── L07-subnet-v1.pkt
+│   └── L08-vlsm-v1.pkt
 └── lessons/                        # Lesson materials for students
     ├── L00-start/
     │   └── lesson.md
@@ -53,5 +57,7 @@
     │   └── lesson.md
     ├── L06-ipv4-addressing/
     │   └── lesson.md
-    └── L07-subnetting/
+    ├── L07-subnetting/
+    │   └── lesson.md
+    └── L08-vlsm-summarization/
         └── lesson.md
