@@ -23,6 +23,7 @@
 - [x] **L07 --- Subnetting (1):** Splitting a block into equal subnets, prefix-to-mask conversion, magic number, network/broadcast/first-host/last-host calculation, host capacity and subnet count formulas, off-by-one errors, two-subnet routing lab in Packet Tracer
 - [x] **L08 --- Subnetting (2): VLSM and Summarization:** Variable-length subnet masks, point-to-point /30 links, address plan documentation, route summarization, overlap errors, and three-router lab implementation in Packet Tracer
 - [x] **L10 --- TCP, UDP, Ports, and Troubleshooting Tools:** Three-way handshake, window concept, UDP vs TCP, port categories and exam list, ICMP, ping and traceroute mechanics, web server lab setup, simulation mode, and systematic troubleshooting (local, return-path, or service).
+- [x] **L11 --- Layer 2 Switching: Frames, MAC Table, ARP:** Ethernet frame structure, MAC address anatomy (OUI, group bit), switch decision logic (learning, flooding, forwarding, filtering), MAC address table and aging, collision and broadcast domains, ARP request/reply mechanics, switch management IP and default gateway, simulation mode event list, and systematic troubleshooting of empty/stale MAC tables.
 
 ---
 
@@ -42,7 +43,8 @@
 │   ├── L06-ipv4-v1.pkt
 │   ├── L07-subnet-v1.pkt
 │   ├── L08-vlsm-v1.pkt
-│   └── L10-tcp-udp-v1.pkt
+│   ├── L10-tcp-udp-v1.pkt
+│   └── L11-switching-v1.pkt
 └── lessons/                        # Lesson materials for students
     ├── L00-start/
     │   └── lesson.md
@@ -63,5 +65,7 @@
     │   └── lesson.md
     ├── L08-vlsm-summarization/
     │   └── lesson.md
-    └── L10-tcp-udp-ports-troubleshooting/
+    ├── L10-tcp-udp-ports-troubleshooting/
+    │   └── lesson.md
+    └── L11-L2-Switching-MAC-ARP/
         └── lesson.md
