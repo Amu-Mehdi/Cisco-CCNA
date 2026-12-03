@@ -25,6 +25,7 @@
 - [x] **L10 --- TCP, UDP, Ports, and Troubleshooting Tools:** Three-way handshake, window concept, UDP vs TCP, port categories and exam list, ICMP, ping and traceroute mechanics, web server lab setup, simulation mode, and systematic troubleshooting (local, return-path, or service).
 - [x] **L11 --- Layer 2 Switching: Frames, MAC Table, ARP:** Ethernet frame structure, MAC address anatomy (OUI, group bit), switch decision logic (learning, flooding, forwarding, filtering), MAC address table and aging, collision and broadcast domains, ARP request/reply mechanics, switch management IP and default gateway, simulation mode event list, and systematic troubleshooting of empty/stale MAC tables.
 - [x] **L12 --- VLAN and Trunking:** VLAN concepts and benefits, access ports vs. trunk ports, 802.1Q tagging, native VLAN, voice VLAN, allowed VLAN list, switchport configuration, saving and verifying the lab, and systematic troubleshooting of "same VLAN but no connectivity" issues.
+- [x] **L13 --- Inter-VLAN Routing:** Router-on-a-stick (subinterfaces, dot1q encapsulation), Layer 3 switch (SVI, `ip routing`), comparison of both methods (cost, performance, scalability), packet-path analysis in simulation mode, four common faults (trunk, wrong tag, PC gateway, shutdown port), and security note on inter-VLAN access.
 
 ---
 
@@ -46,7 +47,9 @@
 │   ├── L08-vlsm-v1.pkt
 │   ├── L10-tcp-udp-v1.pkt
 │   ├── L11-switching-v1.pkt
-│   └── L12-vlan-v1.pkt
+│   ├── L12-vlan-v1.pkt
+│   ├── L13-intervlan-router-v1.pkt
+│   └── L13-intervlan-l3switch-v2.pkt
 └── lessons/                        # Lesson materials for students
     ├── L00-start/
     │   └── lesson.md
@@ -71,5 +74,7 @@
     │   └── lesson.md
     ├── L11-L2-Switching-MAC-ARP/
     │   └── lesson.md
-    └── L12-VLAN-Trunking/
+    ├── L12-VLAN-Trunking/
+    │   └── lesson.md
+    └── L13-intervlan-routing/
         └── lesson.md
